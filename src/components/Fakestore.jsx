@@ -132,7 +132,7 @@ export function Fakestore() {
                 <div className="card-header" style={{ height: '100px' }}>
                   {product.title}
                 </div>
-                <div className="card-body">
+                <div className="card-body">    
                   <dl>
                     <dt>Price</dt>
                     <dd>${product.price}</dd>
